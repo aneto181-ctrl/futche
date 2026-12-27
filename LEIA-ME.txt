@@ -1,0 +1,12 @@
+FUTCHÊ - Versão iPhone e Android (v1.0.16)
+
+Alterações nesta versão:
+1. 20 Escudos Exclusivos em "👑 Torne-se Dono do Seu Próprio Clube!" (aba 🏟️ Império & Clube):
+   - Todos os 20 escudos das duas imagens foram recortados com fundo transparente (chroma key removido) e adicionados à galeria de escolha do seu clube (Farol & Âncora, Dragão de Fogo, Fortaleza Real, Fênix Dourada, Diamante FC, Lobo da Lua, Leão Imperial, Sol Celeste, Forja de Ferro, Touro Bravo, Listrado Clássico, Águia Estrelada, Leão Esmeralda, Âncora Alada, Trovão Cyber, Castelo Cruzado, Estrela Solar, Falcão Laranja, Asas de Louro e Águia Imperial).
+   - Você pode visualizar e escolher a logo antes de fundar o clube e também trocá-la a qualquer momento depois de fundado. O escudo escolhido aparece também no placar das partidas!
+2. Opção "⏩ Pular partida" (Simulação Rápida Inteligente):
+   - Na tela de Partidas (⚽ Jogar / ⏩ Pular): cada liga agora tem o botão "⏩ Pular" ao lado de "⚽ Jogar" para simular o jogo inteiro instantaneamente sem precisar escolher lance por lance.
+   - Dentro da partida em andamento e nos Pênaltis: botão "⏩ Pular partida (simular melhores decisões)" para concluir imediatamente uma partida já iniciada.
+   - Na Copa: botão "⏩ Pular partida" ao lado do botão de jogar a rodada.
+   - A simulação escolhe automaticamente a melhor opção de decisão com maior porcentagem de acerto em cada lance e ativa sua habilidade especial (+25%).
+- Versão atualizada para 1.0.16 no index.html e no version.json.
